@@ -1,0 +1,6 @@
+kind: wasmer.io/App.v0
+name: Wasmer
+owner: joceilton
+package: .
+scaling:
+  mode: single_concurrency
